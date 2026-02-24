@@ -1,16 +1,17 @@
-## Hi there 👋
+# Nicolas Oliveira Ferreira
 
-<!--
-**NicolasOFerreira/NicolasOFerreira** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Ciência da Computação (3º semestre)
 
-Here are some ideas to get you started:
+💻 Foco em Desenvolvimento Web  
+📚 Estudando HTML, CSS, JavaScript e Java  
+🚀 Construindo projetos práticos para evoluir como desenvolvedor
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tecnologias
+- HTML
+- CSS
+- JavaScript
+- Java
+- Git
+
+## Contato
+LinkedIn: ([NicolasOFerreira](https://www.linkedin.com/in/nicolas-de-oliveira-ferreira/))
